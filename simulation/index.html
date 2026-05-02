@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simulador de Incendios</title>
+    <style>
+        canvas { border: 1px solid #000; background-color: #000; }
+        .controles { margin-bottom: 20px; }
+        .estadisticas { margin-top: 20px; font-family: monospace; }
+    </style>
+</head>
+<body>
+    <h1>Simulacion de Incendios Forestales</h1>
+    
+    <div class="controles">
+        <input type="text" id="ciudad" placeholder="Ciudad">
+        <button onclick="obtenerClima()">Cargar Clima</button>
+        <br><br>
+        <input type="number" id="size" placeholder="Tamano (20-200)" value="50">
+        <input type="number" id="p" placeholder="Probabilidad p" step="0.01" value="0.05">
+        <input type="number" id="f" placeholder="Probabilidad f" step="0.001" value="0.001">
+        <button onclick="crearSimulacion()">Nueva Simulacion</button>
+    </div>
+
+    <canvas id="tablero"></canvas>
+
+    <div class="controles">
+        <button onclick="avanzarPaso()">Siguiente Paso</button>
+        <button onclick="alternarAuto()">Auto / Pausa</button>
+        <button onclick="borrarSimulacion()">Borrar Todo</button>
+    </div>
+
+    <div class="estadisticas" id="stats">
+        <p>ID: <span id="sim-id">-</span></p>
+        <p>Pasos: <span id="sim-pasos">0</span></p>
+        <p>Densidad: <span id="sim-densidad">0</span></p>
+        <p>Incendios: <span id="sim-hist">-</span></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

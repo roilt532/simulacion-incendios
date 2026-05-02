@@ -1,0 +1,15 @@
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entorno virtual 
+.venv/
+.uv/
+
+# Base de datos local que no se pue subir
+db.sqlite3
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
